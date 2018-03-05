@@ -7,7 +7,7 @@ pandas作为数据处理工具很好，但总是学了忘，忘了学，今天�
 暂时略过
 ## 3. dataframe的使用 
 ### 3.1. 生成(Creating the dataframe)        
-1. 按列填写数据（字典中一个key下的value是一列），字典的key为列标签
+1. 按列填写数据（字典中一个key下的value是一列），字典的key为列标签.
 df = pd.DataFrame(一个存放数据的字典，index=[指定用于检索的列号，例如1，2])
 
 2. 按行填写数据（二维list中的每个一维list是一行，没有列名，列名由后续columns给出）        
