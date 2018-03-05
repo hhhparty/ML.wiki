@@ -9,8 +9,11 @@ pandas作为数据处理工具很好，但总是学了忘，忘了学，今天�
 ### 3.1. 生成(Creating the dataframe)        
 1.按列填写数据（字典中一个key下的value是一列），字典的key为列标签
 df = pd.DataFrame(一个存放数据的字典，index=[指定用于检索的列号，例如1，2])
+
 2.按行填写数据（二维list中的每个一维list是一行，没有列名，列名由后续columns给出）        
-df = pd.DataFrame(二维list，index=[指定用于检索的列号，例如1，2]，columns= [列标签，可用1，2，3这样的数字或字符串 ])        3.如果检索是多层级的，可以如下定义        
+df = pd.DataFrame(二维list，index=[指定用于检索的列号，例如1，2]，columns= [列标签，可用1，2，3这样的数字或字符串 ])        
+
+3.如果检索是多层级的，可以如下定义        
 df = pd.DataFrame( {“a”:[4,5,6],"b":[7,8,9],"c":[10,11,12]} ,index = pd.MultiIndex.from_tuples([('d',1),('d',2),('e',2)],names=['n','v'])))
 
 ### 3.2 tidy data整洁的数据        
